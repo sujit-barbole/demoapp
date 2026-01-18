@@ -1,0 +1,9 @@
+spring.application.name: demoapp
+
+management:
+  endpoint:
+    health:
+      probes:
+        enabled: true
+
+
